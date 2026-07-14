@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fexster Majamanda - Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0a66c2;
+    color:white;
+    padding:20px 0;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200') center/cover;
+    color:white;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#0a66c2;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0a66c2;
+}
+
+.about,
+.skills,
+.projects,
+.contact{
+    background:white;
+    margin-bottom:20px;
+    border-radius:10px;
+    padding:30px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.skills-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#0a66c2;
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-radius:5px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#f8f8f8;
+    padding:20px;
+    border-radius:10px;
+    border-left:5px solid #0a66c2;
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin-bottom:15px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact button{
+    background:#0a66c2;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+footer{
+    text-align:center;
+    background:#0a66c2;
+    color:white;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Fexster</h2>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Hi, I'm Fexster Majamanda</h1>
+        <p>Health Surveillance Assistant | Data Analyst | Public Health Professional</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am a Public Health Professional and Health Surveillance Assistant with
+        experience in disease surveillance, immunization programs, data collection,
+        monitoring and evaluation, and public health research. I am passionate about
+        improving community health through data-driven decision making.
+    </p>
+</section>
+
+<section id="skills" class="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-list">
+        <div class="skill">Excel</div>
+        <div class="skill">SPSS</div>
+        <div class="skill">STATA</div>
+        <div class="skill">DHIS2</div>
+        <div class="skill">KoboToolbox</div>
+        <div class="skill">ODK</div>
+        <div class="skill">Data Analysis</div>
+        <div class="skill">Public Health</div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project">
+            <h3>Vaccination Dashboard</h3>
+            <p>Interactive dashboard for monitoring vaccine administration and coverage.</p>
+        </div>
+
+        <div class="project">
+            <h3>Disease Surveillance System</h3>
+            <p>Data reporting and tracking system for infectious disease monitoring.</p>
+        </div>
+
+        <div class="project">
+            <h3>Community Health Survey</h3>
+            <p>Digital data collection using KoboToolbox and ODK platforms.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Fexster Majamanda. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute('href'))
+            .scrollIntoView({
+                behavior: 'smooth'
+            });
+    });
+});
+</script>
+
+</body>
+</html>
